@@ -17,6 +17,7 @@ def solver(program):
             distance += 1
             currentWaypoint = waypoints[index]
             index += 1
+            
             if i == currentWaypoint:
                 totalDistance += distance
                 distance = 0
