@@ -26,6 +26,7 @@ def solver(program):
 
     print(totalDistance)
 
+
 dicts = {}
 
 for i in theProgram:
@@ -34,11 +35,9 @@ for i in theProgram:
     else:
         dicts[i] += 1
 
-print(dicts)
-
 index = 0
-
 newProgram = ""
+
 
 for i in range(0, len(waypoints)):
     if waypoints[index] == "y":
@@ -54,7 +53,6 @@ for i in range(0, len(waypoints)):
 
     if index == -1:
         index = 5
-
 
 
 solver(newProgram)
