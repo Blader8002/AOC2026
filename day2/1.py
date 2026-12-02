@@ -14,15 +14,13 @@ for i in program:
             index = 0
         distance += 1
         currentWaypoint = waypoints[index]
+        index += 1
 
         if i == currentWaypoint:
             totalDistance += distance
             distance = 0
-            index += 1
             break
-        else:
-            index += 1
-
+        
 print(totalDistance)
 
 
